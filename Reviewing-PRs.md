@@ -8,3 +8,9 @@
 6. Should the block be an auto-block / link-block?
 7. Is the authoring brittle or unintuitive?
 8. Is the performance expected to be bad (i.e. embedding an outside service) or is the block expected to be performant and cause no performance regressions?
+9. Are the files organized in a way that meet current practices?
+10. Is the feature built in a way that meets the appropriate use case:
+    * Should the feature be a block? (ex. Marquee)
+    * Should the feature be a link block? (ex. youtube)
+    * Should the feature be a... feature? (ex. interlinks)
+    * Should the feature be built as part of section metadata?
