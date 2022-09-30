@@ -7,3 +7,4 @@
 5. Blocks should never modify anything outside their own context.
 6. Should the block be an auto-block / link-block?
 7. Is the authoring brittle or unintuitive?
+8. Is the performance expected to be bad (i.e. embedding an outside service) or is the block expected to be performant and cause no performance regressions?
