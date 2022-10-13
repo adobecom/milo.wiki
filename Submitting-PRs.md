@@ -1,0 +1,26 @@
+## Approvals
+1. Every PR needs at least two approvals.
+2. Approvals & changes can come from _anyone_. Milo Admins are responsible for the binding approvals.
+3. Milo Contributors can merge approved PRs into any branch besides main.
+4. Milo Admins can merge approved PRs into main.
+
+## Commit Template
+Place this in your home folder.
+
+`.gitcommittemplate`
+```
+MWPW-xxxx - Summarize changes in 50 characters or less
+
+* Add your
+* Specicic
+* Features or fixes
+
+Resolves: [MWPW-NUMBER](MWPW-URL)
+
+**Test URLs:**
+- Before: https://main--milo--adobecom.hlx.page/?martech=off
+- After: https://<branch>--milo--adobecom.hlx.page/?martech=off
+```
+
+## 1x JIRA | 1x Commit | 1x PR
+We _encourage_ you to have one commit per PR. By doing so, your PR will be pre-populated with relevant information. This is not required. If you wish to follow this process, it may require squashing commits before you PR. Github has a [good guide](https://gist.github.com/patik/b8a9dc5cd356f9f6f980#squashing-git-commits) on how to do this. Reach out to the team if you have more questions.
