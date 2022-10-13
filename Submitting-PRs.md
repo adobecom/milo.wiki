@@ -4,6 +4,14 @@
 3. Milo Contributors can merge approved PRs into any branch besides main.
 4. Milo Admins can merge approved PRs into main.
 
+## Audits
+A PR must pass all audits run by Github. If an audit does not pass, an admin is required to merge.
+
+* For Lighthouse, we generally expect 98 or above.
+* For code coverage, we generally expect 98% or above.
+
+There are exceptions to every audit depending on the context of the fix or feature.
+
 ## Commit Template
 Place this in your home folder.
 
