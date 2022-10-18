@@ -1,10 +1,10 @@
 ## Labels
 
-release = we send a release email using your PR title & body.
+**release** = we send a release email using your PR title & body.
 
-verified = it's been tested by someone
+**verified** = it's been tested by someone (that isn't the PR requestor)
 
-trivial = no one needs to test this
+**trivial** = no one needs to test this
 
 ## When to use
 
