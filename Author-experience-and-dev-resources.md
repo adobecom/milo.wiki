@@ -1,4 +1,4 @@
-https://www.hlx.live/docs/davidsmodel
+https://www.hlx.live/docs/davidsmodel - How to build a good authoring experience
 
 https://milo.adobe.com/blog/2022/07/05/block-design - My manifesto on good block design. Both from an authoring and dev perspective.
 
