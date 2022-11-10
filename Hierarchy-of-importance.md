@@ -1,4 +1,4 @@
-The following can help you make a decision for a given question about who is your most important customer...
+Who to consider when making a decision:
 
 1. **What is good for the visitor?** - Our site visitors are our most important customer. When weighing a decision, the visitor takes top priority.
 2. **What is good for SEO?** - Ultimately, search engines are how our visitors get to our site.
