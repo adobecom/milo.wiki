@@ -16,4 +16,6 @@
     * Ensure JSON calls do not happen more than necessary (placeholders)
     * Ensure feature parity between page & fragment use.
 12. Does the PR correctly support contentRoot & codeRoot for consumers that exist in sub-directories (/pages/)
+    * A feature should not blindly use `/` in front of paths because many consumers are sub-directories - `/acrobat`, `/pages`.
+    * In most cases, `config.locale.contentRoot` is the most preferred prefix while content that is considered region-agnostic can use `contentRoot`.
 13. Does the PR correctly support language-based sites (blog.adobe.com) as well as region based sites (business.adobe.com)
