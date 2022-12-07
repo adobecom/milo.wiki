@@ -17,3 +17,5 @@
 11. Does the PR support fragments correctly?
     * Ensure JSON calls do not happen more than necessary (placeholders)
     * Ensure feature parity between page & fragment use.
+12. Does the PR correctly support contentRoot & codeRoot for consumers that exist in sub-directories (/pages/)
+13. Does the PR correctly support language-based sites (blog.adobe.com) as well as region based sites (business.adobe.com)
