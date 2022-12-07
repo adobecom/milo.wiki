@@ -14,3 +14,6 @@
     * Should the feature be a link block? (ex. youtube)
     * Should the feature be a... feature? (ex. interlinks)
     * Should the feature be built as part of section metadata?
+11. Does the PR support fragments correctly?
+    * Ensure JSON calls do not happen more than necessary (placeholders)
+    * Ensure feature parity between page & fragment use.
