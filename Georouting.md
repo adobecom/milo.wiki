@@ -10,5 +10,5 @@ fallbackRouting | 'on', 'off' | 'off' | this enables fallback links if localized
 
 <h2>locales</h2><p>In your scripts.js, you also have a locales object. Make sure you add all the locales, for which you want Georouting to work with. Authors will configure what text and link text will belong with each locale in the georouting.xlsx file at the root of your sharepoint project.&nbsp;</p>
 
-![image](https://user-images.githubusercontent.com/115231412/210555197-9494cc47-0978-4156-a38a-ce11ff080f2e.png)
+![image](https://user-images.githubusercontent.com/115231412/210555333-bc1220b4-59aa-4e57-ae80-f87e162c213f.png)
 
