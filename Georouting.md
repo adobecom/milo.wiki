@@ -2,7 +2,7 @@
 
 Key | Possible Values | Default Value | What it does
 -- | -- | -- | --
-georouting | 'on', 'off' | 'off' | This turns georouting on or off. If you don't turn it on, the modal will never appear
+geoRouting | 'on', 'off' | 'off' | This turns georouting on or off. If you don't turn it on, the modal will never appear
 fallbackRouting | 'on', 'off' | 'off' | this enables fallback links if localized sibling pages don't exist. If you're on adobe.com/examplePage for example and are located in Switzerland, the georouting modal would show you a link to adobe.com/ch_de/examplePage.If this swiss link leads to a sibling page which doesn't exist though, then fallbackRouting would make the modal show you a swiss link leading to the site root of that locale, so adobe.com/ch_de/ .If fallbackRouting is turned off and a localized sibling page doesn't exist, then we won't display the link. If there are no links to sibling pages to display, then we won't display the modal.
 
 ![image](https://user-images.githubusercontent.com/115231412/210555062-ba39c0d8-fd03-4916-a7b2-60616749ba7e.png)
