@@ -20,7 +20,7 @@ In scripts.js, you also have a locales object. Make sure you add all the locales
 ## Content
 
 ### georouting.xlsx
-Your site will need to have a GeoRouting spreadsheet located in your contentRoot (usually `/`). Documentation for how the excel should be structured is documented [here](https://milo.adobe.com/docs/authoring/georouting). If you have questions please reach out to the Milo team for the format of this document. It contains all the strings necessary to present the modal to a visitor.
+Your site will need to have a GeoRouting spreadsheet located in your contentRoot (usually `/`). Documentation for how the spreadsheet should be structured is documented [here](https://milo.adobe.com/docs/authoring/georouting). If you have questions please reach out to the Milo team for the format of this document. It contains all the strings necessary to present the modal to a visitor.
 
 ### Migrations
 If you are doing a phased or staggered migration on your site, it is possible your CDN will not have this URL publicly available.
