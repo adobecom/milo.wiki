@@ -1,11 +1,57 @@
+The following is a list of resources to help you with your journey learning Franklin and Milo.
+
+## Franklin overview / architecture
+https://github.com/adobe/helix-home/blob/main/docs/architecture.md#aws-delivery-stack
+
+Above you will find the Franklin architecture diagram.
+
+In short, Franklin takes documents created in Word or Google Docs and converts it to markdown (.md). These files live in an object store (S3). For code (JS & CSS), files pushed to Github will be automatically copied to another object store. When a request happens, JS & CSS are delivered straight off the object store and the MD is converted to HTML at time of request.
+
+**Note:** there is no server-side extensibility in Franklin. All functionality should be done client-side or a 3rd party service (I/O Runtime).
+
+## Prerequisites
+### Knowledge
+It is highly encouraged a developer has a basic understanding of HTML, CSS, and JS. A deep understanding of ES6 is strongly encouraged.
+
+### Software
+1. Node v16+
+2. NPM 8+
+
+## Servers vs Serverless
+Franklin sits on a serverless architecture. This means you do not "provision" anything to get up and running. The URLs you use for Franklin can be tied back to your project's github information:
+
+```
+https://{branch-name}--{repo-name}--{repo-owner}.hlx.page
+```
+
+## What comes OOTB with Franklin
+1. DOCX to MD to HTML
+2. Viewing HTML without the head tag (`*.plain.html`)
+3. XLSX to JSON
+4. Creating indexes of content (query-index.yaml / query-index.json)
+5. Creating sitemaps from content indexes (helix-sitemap.yaml)
+6. Handle form submissions
+7. Handle previewing and publishing content
+8. Ability to upload PDF and SVG
+
+## What is Milo vs Franklin
+Franklin is a CMS application. You can think of Milo as a Franklin SDK for creating sites for Franklin. Milo comes with features to extend Franklin capabilities to make building sites for adobe.com easier.
+
+When a Milo-based project is created, it will use Milo as a central place for many common features. Including:
+
+1. Blocks (aka components)
+1. Localization
+1. Authoring enhancements - library, tools, etc.
+1. Globalization (GeoRouting)
+1. General purpose utilities (SVGs, icons, placeholders, link decorators, etc.)
+
+## Getting started developing on Franklin & Milo
+[Milo developer brown bag](https://adobe-my.sharepoint.com/personal/cmillar_adobe_com/_layouts/15/stream.aspx?id=%2Fpersonal%2Fcmillar%5Fadobe%5Fcom%2FDocuments%2FRecordings%2FMilo%20developer%20brown%20bag%20session%2D20220606%5F141229%2DMeeting%20Recording%2Emp4) (skip to 24:05)
+
+---
+## WIP Below
 
 
-1. Franklin overview / architecture
-1. Prerequisites
-1. Getting started
-1. How less u can care about servers
-1. What comes OOTB with Franklin
-1. How Milo makes Franklin nicer
 1. Git workflow and playing/previewing with branches with Milo / Franklin
 1. Milo Blocks and how can u create a new one
 1. Authoring
