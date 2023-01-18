@@ -8,6 +8,8 @@
 
 **run-nala** = run automated regression tests
 
+**@block-name** = run automated tests that strictly effect a particular block or feature, i.e. '@marquee'
+
 ## When to use
 
 You need to have either verified or trivial to be able to merge.
