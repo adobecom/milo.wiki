@@ -48,6 +48,11 @@ When a Milo-based project is created, it will use Milo as a central place for ma
 ## Getting started developing on Franklin & Milo
 [Milo developer brown bag](https://adobe-my.sharepoint.com/personal/cmillar_adobe_com/_layouts/15/stream.aspx?id=%2Fpersonal%2Fcmillar%5Fadobe%5Fcom%2FDocuments%2FRecordings%2FMilo%20developer%20brown%20bag%20session%2D20220606%5F141229%2DMeeting%20Recording%2Emp4) (skip to 24:05)
 
+## Building a Milo-based project from scratch
+[Build a milo-project from scratch](https://adobe-my.sharepoint.com/:v:/p/cmillar/Eenk3B3dlCpKt8SC_JtLzG0B-VKX0UzkcEdL4aEmZ6bH8g?e=9AVt17)
+
+Covers creating a new repo, setting up content, tying code and content together, and handling permissions for content. A few extras as well.. anatomy of a consuming project, debugging, relationship between milo and consumers, etc.
+
 ---
 ## WIP Below
 
