@@ -1,5 +1,9 @@
 The following is a list of resources to help you with your journey learning Franklin and Milo.
 
+If you have questions, ask them here: https://milo.adobe.com/community
+
+**Remember:** share early and share often.
+
 ## Franklin overview / architecture
 https://github.com/adobe/helix-home/blob/main/docs/architecture.md#aws-delivery-stack
 
