@@ -1,6 +1,10 @@
 The following is a list of resources to help you with your journey learning Franklin and Milo.
 
+
+## Questions
 If you have questions, ask them here: https://milo.adobe.com/community
+
+If you have a question, and don't know where to ask (or is private), use: https://github.com/orgs/adobecom/teams/community
 
 **Remember:** share early and share often.
 
