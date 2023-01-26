@@ -61,6 +61,41 @@ When a Milo-based project is created, it will use Milo as a central place for ma
 
 Covers creating a new repo, setting up content, tying code and content together, and handling permissions for content. A few extras as well.. anatomy of a consuming project, debugging, relationship between milo and consumers, etc.
 
+## Content
+
+### Content Root
+The content root is where you content should live. This can be `/` or it can be something like `/acrobat` (www.adobe.com/acrobat) this is to help many projects share the same domain.
+
+### Code Root
+Setting the code root can also help to avoid JS & CSS collisions when multiple projects share the same domain:
+
+1. www.adobe.com/acrobat/scripts/scripts.js 
+2. www.adobe.com/express/scripts/scripts.js
+3. etc.
+
+### Files required at base
+There are certain files that cannot live in your codeRoot or contentRoot paths. Some of these files will live in github, and some will live in SharePoint.
+
+#### GitHub Repository
+
+1. head.html
+2. fstab.yaml
+3. helix-query.yaml
+4. helix-sitemap.yaml
+5. .hlxignore
+6. helix-version.txt
+
+#### SharePoint Folder
+1. .helix
+    1. config.xlsx - Used to set cache flushing credentials
+    1. headers.xlsx - Used to set headers for the entire site
+2. metadata.xlsx - Used to set shared metadata properties across the site (much like Inherited Page Properties in AEM)
+3. redirects.xlsx - Used for redirects
+
+
+
+
+
 ---
 ## WIP Below
 
