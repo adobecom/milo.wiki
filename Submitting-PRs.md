@@ -31,4 +31,7 @@ Resolves: [MWPW-NUMBER](MWPW-URL)
 ```
 
 ## 1x JIRA | 1x Commit | 1x PR
-We _encourage_ you to have one commit per PR. By doing so, your PR will be pre-populated with relevant information. This is not required. If you wish to follow this process, it may require squashing commits before you PR. Github has a [good guide](https://gist.github.com/patik/b8a9dc5cd356f9f6f980#squashing-git-commits) on how to do this. Reach out to the team if you have more questions.
+We _encourage_ you to have one commit per PR. By doing so, your PR will be pre-populated with relevant information. This is not required. If you wish to follow this process, it may require squashing commits before you PR. Please see below for our recommended way of squashing commits. Reach out to the team if you have more questions.
+
+## Squashing commits
+We believe every commit that lands into Milo main should have meaning. We do not expect this for work in progress commits. This is why we recommend squashing your commits to 
