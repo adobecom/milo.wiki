@@ -61,7 +61,8 @@ When a Milo-based project is created, it will use Milo as a central place for ma
 
 Covers creating a new repo, setting up content, tying code and content together, and handling permissions for content. A few extras as well.. anatomy of a consuming project, debugging, relationship between milo and consumers, etc.
 
-## Content
+## Code & Content
+Some pieces of content and code must live in specific places in order for them to work. The following provides some guidance on these pieces.
 
 ### Content Root
 The content root is where you content should live. This can be `/` or it can be something like `/acrobat` (www.adobe.com/acrobat) this is to help many projects share the same domain.
@@ -91,10 +92,6 @@ There are certain files that cannot live in your codeRoot or contentRoot paths. 
     1. headers.xlsx - Used to set headers for the entire site
 2. metadata.xlsx - Used to set shared metadata properties across the site (much like Inherited Page Properties in AEM)
 3. redirects.xlsx - Used for redirects
-
-
-
-
 
 ---
 ## WIP Below
