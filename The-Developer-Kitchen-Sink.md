@@ -54,7 +54,11 @@ When a Milo-based project is created, it will use Milo as a central place for ma
 1. General purpose utilities (SVGs, icons, placeholders, link decorators, etc.)
 
 ## Getting started developing on Franklin & Milo
+
+### Entry-level developer brown bag
 [Milo developer brown bag](https://adobe-my.sharepoint.com/personal/cmillar_adobe_com/_layouts/15/stream.aspx?id=%2Fpersonal%2Fcmillar%5Fadobe%5Fcom%2FDocuments%2FRecordings%2FMilo%20developer%20brown%20bag%20session%2D20220606%5F141229%2DMeeting%20Recording%2Emp4) (skip to 24:05)
+
+##
 
 ## Testing Milo
 [Testing on Milo](https://adobe-my.sharepoint.com/:v:/p/cmillar/EXNYHN0HWxNMnQUso-ZhxwMBv97vN5m6isFzW2uSJa1Cng?e=B6Ulwq)
