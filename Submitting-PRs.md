@@ -35,3 +35,6 @@ We _encourage_ you to have one commit per PR. By doing so, your PR will be pre-p
 
 ## Squashing commits
 We believe every commit that lands into Milo main should have meaning. We do not expect this for work in progress commits. This is why we recommend squashing your commits to 
+
+## Drafts PRs
+No new draft PR should be opened to keep the PR count down.  If you would like a review of draft code please reach out on [#milo-community](https://adobe-mwp.slack.com/archives/C03B0BUA75E) with a link to your branch.
