@@ -38,3 +38,5 @@ We believe every commit that lands into Milo main should have meaning. We do not
 
 ## Drafts PRs
 No new draft PR should be opened to keep the PR count down.  If you would like a review of draft code please reach out on [milo-community discussion forum](https://github.com/orgs/adobecom/discussions) with a link to your branch.
+Another way to tackle "draft" PRs is to send us a diff.
+For example: https://github.com/adobecom/milo/compare/main...review-schema
