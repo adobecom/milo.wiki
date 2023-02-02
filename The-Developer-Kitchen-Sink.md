@@ -100,6 +100,10 @@ There are certain files that cannot live in your codeRoot or contentRoot paths. 
 2. metadata.xlsx - Used to set shared metadata properties across the site (much like Inherited Page Properties in AEM)
 3. redirects.xlsx - Used for redirects
 
+## Block Library
+![Library Docs](https://user-images.githubusercontent.com/1972095/216461130-852529a7-30f5-4095-a598-2c31b663f9f7.png)
+
+
 ---
 ## WIP Below
 
@@ -108,7 +112,7 @@ There are certain files that cannot live in your codeRoot or contentRoot paths. 
 1. Milo Blocks and how can u create a new one
 1. Authoring
 1. Metadata
-1. Sidekick and how u get your block in sidekick
+1. Running Milo locally with HTTPS
 1. PR and Checks
 1. Milo Release Workflow
 1. How / Why you must care about performance of your code (as opposed to how it was writing server side code in AEM)
