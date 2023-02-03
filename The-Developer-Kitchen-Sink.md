@@ -4,7 +4,7 @@ The following is a list of resources to help you with your journey learning Fran
 ## Questions
 If you have questions, ask them here: https://milo.adobe.com/community
 
-If you have a question, and don't know where to ask (or is private), use: https://github.com/orgs/adobecom/teams/community
+If you have a question and don't know where to ask (or is private), use: https://github.com/orgs/adobecom/teams/community
 
 **Remember:** share early and share often.
 
@@ -57,6 +57,10 @@ When a Milo-based project is created, it will use Milo as a central place for ma
 
 ### Entry-level developer brown bag
 [Milo developer brown bag](https://adobe-my.sharepoint.com/personal/cmillar_adobe_com/_layouts/15/stream.aspx?id=%2Fpersonal%2Fcmillar%5Fadobe%5Fcom%2FDocuments%2FRecordings%2FMilo%20developer%20brown%20bag%20session%2D20220606%5F141229%2DMeeting%20Recording%2Emp4) (skip to 24:05)
+
+### Performance
+[Milo Performance Brown Bag](https://adobe-my.sharepoint.com/:v:/p/cmillar/Eeq_jQEuC-BBlNpLiVSJlisBcndoEmkEJf_2JBXdXrVRMg?e=OYVj2v) - A deep dive into Milo's performance life cycle.
+
 
 ##
 
