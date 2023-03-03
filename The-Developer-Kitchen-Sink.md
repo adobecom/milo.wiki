@@ -85,6 +85,8 @@ Setting the code root can also help to avoid JS & CSS collisions when multiple p
 2. www.adobe.com/express/scripts/scripts.js
 3. etc.
 
+[Content mapping video](https://adobe-my.sharepoint.com/personal/adamb_adobe_com/_layouts/15/stream.aspx?id=%2Fpersonal%2Fadamb%5Fadobe%5Fcom%2FDocuments%2FRecordings%2FFedPub%20Akamai%20Discussion%20%5F%20KT%2D20230303%5F114145%2DMeeting%20Recording%2Emp4&ga=1)
+
 ### Files required at base
 There are certain files that cannot live in your codeRoot or contentRoot paths. Some of these files will live in github, and some will live in SharePoint.
 
