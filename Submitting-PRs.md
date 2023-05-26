@@ -33,6 +33,15 @@ Resolves: [MWPW-NUMBER](MWPW-URL)
 ## 1x JIRA | 1x Commit | 1x PR
 We _encourage_ you to have one commit per PR. By doing so, your PR will be pre-populated with relevant information. This is not required. If you wish to follow this process, it may require squashing commits before you PR. Please see below for our recommended way of squashing commits. Reach out to the team if you have more questions.
 
+## Pull Request Title
+We recommend the following title format:
+
+```
+MWPW-xxxx - Summarize changes in 50 characters or less
+```
+This ensures glanceable information for the reviewers and will help get a PR approved faster.
+
+
 ## Squashing commits
 We believe every commit that lands into Milo main should have meaning. We do not expect this for work in progress commits. This is why we recommend squashing your commits to 
 
