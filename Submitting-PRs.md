@@ -9,6 +9,7 @@ A PR must pass all audits run by Github. If an audit does not pass, an admin is 
 
 * For Lighthouse, we generally expect 98 or above.
 * For code coverage, we generally expect 98% or above.
+* For Adobe CLA, you must be a part of the adobecom org.
 
 There are exceptions to every audit depending on the context of the fix or feature.
 
@@ -29,8 +30,6 @@ Resolves: [MWPW-NUMBER](MWPW-URL)
 - Before: https://main--milo--adobecom.hlx.page/?martech=off
 - After: https://<branch>--milo--adobecom.hlx.page/?martech=off
 ```
-## Adobe CLA
-Milo performs an "Adobe CLA" check to ensure you are either an Adobe employee or you have signed the Adobe Open Source agreement. In order for this check to pass, you need to be added to an `adobecom` team. This is separate from any other existing CLAs / additions you may have done for the `adobe` org on Github.
 
 ## 1x JIRA | 1x Commit | 1x PR
 We _encourage_ you to have one commit per PR. By doing so, your PR will be pre-populated with relevant information. This is not required. If you wish to follow this process, it may require squashing commits before you PR. Please see below for our recommended way of squashing commits. Reach out to the team if you have more questions.
