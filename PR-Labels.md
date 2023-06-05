@@ -1,12 +1,25 @@
 ## Labels
 
-**release** = we send a release email using your PR title & body.
+### Required Labels
+
+Every PR MUST have one of these 2 labels:
 
 **verified** = it's been tested by someone (that isn't the PR requestor)
 
 **trivial** = no one needs to test this
 
+### Communication Labels
+
+There are 2 labels that will trigger emails that contain the PR title and description.
+
+**new-feature** = Anytime a new block, tool or feature is being submitted this label should be used. This label will trigger a milo email announcing the addition of the feature.  This email is sent to devs, authors and PMs so it is suggested that the beginning of the PR description describes in non-dev-speak what the feature is all about.  Email is sent to Grp-Milo-Release
+
+**high-impact** = Any change that all Milo consumers should be aware of.  E.g: breaking changes or a new feature that requires client setup.  This will send an email to Grp-Milo-Dev.  Any instructions of what consumers need to do should be included in the PR description.
+
+### Other labels
+
 **run-nala** = run automated regression tests
+
 **@block-name** = run automated tests that strictly effect a particular block or feature, i.e. '@marquee'
 
 **do not merge** = branch should not be merged 
@@ -15,11 +28,15 @@
 
 You need to have either verified or trivial to be able to merge.
 
-Don't add the release label unless you want to send an email to a lot of people and you know your grammar is top notch.
-
-If you've added a new feature then generally the release label should be added. If it is just a bug fix or hot-fix then no release label.
+Don't add the **new-feature** label unless you want to send an email to a lot of people and you know your grammar is top notch.
 
 Add run-nala any time you would like to run the test automation for regression. If you have updated a specific type of block, you can add specific labels as well that allow to just select those tests instead of running all of them. For example, if you made an update to the marquee block in a PR, you would choose both the 'run-nala' label and the '@marquee' label. Then only the marquee tests would run.
 
 **do not merge**
 If you have a PR that needs just a bit of time due to feedback, the Do Not Merge label can be used to indicate that.  This label should only be used for a day or two max though.
+
+## Project / Component Labels
+
+In general project labels should not be created unless it's a very big task. Examples are Commerce & Gnav.
+
+Please do not create a label for a specific block or small feature, we want to keep the label list short. As long as the dev includes the block name in the title or description, we can easily filter the PRs with a text search.
