@@ -12,7 +12,9 @@ Every PR MUST have one of these 2 labels:
 
 There are 2 labels that will trigger emails that contain the PR title and description.
 
-**new-feature** = Anytime a new block, tool or feature is being submitted this label should be used. This label will trigger a milo email announcing the addition of the feature.  This email is sent to devs, authors and PMs so it is suggested that the beginning of the PR description describes in non-dev-speak what the feature is all about.  Email is sent to Grp-Milo-Release
+**new-feature** = Anytime a new block, tool or feature is being submitted this label should be used. This label will trigger a milo email announcing the addition of the feature.  This email is sent to devs, authors and PMs so it is suggested that the beginning of the PR description describes in non-dev-speak what the feature is all about.  Email is sent to Grp-Milo-Release.
+
+In addition please have some sample/testing docs available outlining basic enhancements and any authoring details needed. This will be used to update the sidekick block library and provide authoring documentation to the authoring community. If you have questions related to this please reach out to the Milo Core team members.
 
 **high-impact** = Any change that all Milo consumers should be aware of.  E.g: breaking changes or a new feature that requires client setup.  This will send an email to Grp-Milo-Dev.  Any instructions of what consumers need to do should be included in the PR description.
 
@@ -28,7 +30,8 @@ There are 2 labels that will trigger emails that contain the PR title and descri
 
 You need to have either verified or trivial to be able to merge.
 
-Don't add the **new-feature** label unless you want to send an email to a lot of people and you know your grammar is top notch.
+Don't add the **new-feature** label unless you want to send an email to a lot of people and you know your grammar is top notch. 
+* **new-feature** should be added for any feature enhancements or new blocks. See details above about what's needed when adding the **new-feature** label.
 
 Add run-nala any time you would like to run the test automation for regression. If you have updated a specific type of block, you can add specific labels as well that allow to just select those tests instead of running all of them. For example, if you made an update to the marquee block in a PR, you would choose both the 'run-nala' label and the '@marquee' label. Then only the marquee tests would run.
 
