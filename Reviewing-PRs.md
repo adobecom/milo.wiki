@@ -19,3 +19,5 @@
     * A feature should not blindly use `/` in front of paths because many consumers are sub-directories - `/acrobat`, `/pages`.
     * In most cases, `config.locale.contentRoot` is the most preferred prefix while content that is considered region-agnostic can use `contentRoot`.
 13. Does the PR correctly support language-based sites (blog.adobe.com) as well as region based sites (business.adobe.com)
+14. Did the feature add anything to utils.js and it shouldn't have?
+    * Only if something is needed for every LCP should it be inside utils.js.
