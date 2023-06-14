@@ -4,7 +4,7 @@ The following is a list of resources to help you with your journey learning Fran
 ## Questions
 If you have questions, ask them here: https://milo.adobe.com/community
 
-If you have a question and don't know where to ask (or is private), use: https://github.com/orgs/adobecom/teams/community
+If you have a question and don't know where to ask (or is private), use: https://git.corp.adobe.com/orgs/wcms/discussions
 
 **Remember:** share early and share often.
 
@@ -13,7 +13,7 @@ https://github.com/adobe/helix-home/blob/main/docs/architecture.md#aws-delivery-
 
 Above you will find the Franklin architecture diagram.
 
-In short, Franklin takes documents created in Word or Google Docs and converts it to markdown (.md). These files live in an object store (S3). For code (JS & CSS), files pushed to Github will be automatically copied to another object store. When a request happens, JS & CSS are delivered straight off the object store and the MD is converted to HTML at time of request.
+In short, Franklin takes documents created in Word or Google Docs and converts them to markdown (.md). These files live in an object store (S3). For code (JS & CSS), files pushed to Github will be automatically copied to another object store. When a request happens, JS & CSS are delivered straight off the object store and the MD is converted to HTML at time of request.
 
 **Note:** there is no server-side extensibility in Franklin. All functionality should be done client-side or a 3rd party service (I/O Runtime).
 
@@ -110,6 +110,20 @@ There are certain files that cannot live in your codeRoot or contentRoot paths. 
 ## Block Library
 ![Library Docs](https://user-images.githubusercontent.com/1972095/216461130-852529a7-30f5-4095-a598-2c31b663f9f7.png)
 
+## Naming conventions
+We try to make names as human readable as possible. While `true` or `false` can be developer friendly, they are not human friendly. Instead of `{true|false}` we prefer `{on|off}`.
+
+It's also best to not put boolean-like values as part of query parameters as they are harder to remember:
+```js
+// good
+?martech=off
+```
+
+```js
+// bad
+?disableMartech=on
+```
+When architecting a solution where a human is involved, please try to keep this guidance in mind.
 
 ---
 ## WIP Below
