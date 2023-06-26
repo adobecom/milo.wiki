@@ -19,16 +19,16 @@ In scripts.js, you also have a locales object. Make sure you add all the locales
 
 ## Content
 
-### georouting.xlsx
+### georoutingv2.xlsx
 Your site will need to have a GeoRouting spreadsheet located in your contentRoot (usually `/`). Documentation for how the spreadsheet should be structured is documented [here](https://milo.adobe.com/docs/authoring/georouting). If you have questions please reach out to the Milo team for the format of this document. It contains all the strings necessary to present the modal to a visitor.
 
 ### Migrations
 If you are doing a phased or staggered migration on your site, it is possible your CDN will not have this URL publicly available.
 
 **Example:**
-`https://main--bacom--adobecom.hlx.page/georouting.json` - 200 (good)
+`https://main--bacom--adobecom.hlx.page/georoutingv2.json` - 200 (good)
 
-`https://business.adobe.com/georouting.json` - 404 (bad)
+`https://business.adobe.com/georoutingv2.json` - 404 (bad)
 
 Please work with your CDN provider to ensure this path is publicly available.
 
