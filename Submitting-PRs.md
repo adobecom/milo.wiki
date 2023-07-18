@@ -1,7 +1,7 @@
 ## Approvals
 1. Every PR needs at least two approvals.
 2. Approvals & changes can come from _anyone_. Milo Admins are responsible for the binding approvals.
-3. [Milo Contributors](https://github.com/orgs/adobecom/teams/milo-contributor/members) can send PR's from forks.
+3. [Milo Contributors](https://github.com/orgs/adobecom/teams/milo-contributor/members) can send PRs from forks.
 4. [Milo Committers](https://github.com/orgs/adobecom/teams/milo-committers/members) can merge approved PRs into any branch besides main.
 5. [Milo Admins](https://github.com/orgs/adobecom/teams/admins/members) can merge approved PRs into main.
 
