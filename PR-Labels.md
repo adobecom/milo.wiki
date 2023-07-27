@@ -2,15 +2,17 @@
 
 ### Required Labels
 
-Every PR MUST have one of these 2 labels:
+Every PR MUST have one of these 3 labels:
 
 **verified** = it's been tested by someone (that isn't the PR requestor)
 
 **trivial** = no one needs to test this
 
+**needs-verification** = this PR needs to be tested before getting merged
+
 ### Communication Labels
 
-There are 2 labels that will trigger emails that contain the PR title and description.
+There are 3 labels that will trigger emails that contain the PR title and description.
 
 **new-feature** = Anytime a new block, tool or feature is being submitted this label should be used. This label will trigger a milo email announcing the addition of the feature.  This email is sent to devs, authors and PMs so it is suggested that the beginning of the PR description describes in non-dev-speak what the feature is all about.  Email is sent to Grp-Milo-Release.
 
