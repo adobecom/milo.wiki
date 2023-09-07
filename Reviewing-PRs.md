@@ -1,3 +1,4 @@
+1. Is there a JIRA ticket?
 1. Is the block name intuitive for authors?
 2. Are the variant names intuitive for authors? How do they map to Consonant?
 3. Is the solution correctly using areas of concern: page, sections, blocks?
@@ -22,3 +23,4 @@
 14. Did the feature add anything to utils.js and it shouldn't have?
     * Only if something is needed for every LCP should it be inside utils.js.
 15. Are there any unexpected console logs?
+1. Is the code in the right place (no unnecessary code in utils.js etc)
