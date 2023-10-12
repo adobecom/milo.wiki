@@ -5,6 +5,9 @@
 4. [Milo Committers](https://github.com/orgs/adobecom/teams/milo-committers/members) can merge approved PRs into any branch besides main.
 5. [Milo Admins](https://github.com/orgs/adobecom/teams/admins/members) can merge approved PRs into main.
 
+## Ready to review
+Ensure to read on how to get your PR into a [reviewable state](https://github.com/orgs/adobecom/discussions/997) and that all the PR checks are green before you assign any reviewers.
+
 ## Audits
 A PR must pass all audits run by Github. If an audit does not pass, an admin is required to merge.
 
