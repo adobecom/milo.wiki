@@ -1,4 +1,5 @@
 1. Is there a JIRA ticket?
+1. Does the PR follow the 1x1x1 rule? 1 PR = 1 JIRA = 1 Issue. It is strongly encouraged that PRs are small in scope.
 1. Is the block name intuitive for authors?
 2. Are the variant names intuitive for authors? How do they map to Consonant?
 3. Is the solution correctly using areas of concern: page, sections, blocks?
