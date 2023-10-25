@@ -25,7 +25,7 @@ Place this in your home folder.
 MWPW-xxxx - Summarize changes in 50 characters or less
 
 * Add your
-* Specicic
+* Specific
 * Features or fixes
 
 Resolves: [MWPW-NUMBER](MWPW-URL)
