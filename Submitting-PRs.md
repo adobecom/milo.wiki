@@ -31,7 +31,7 @@ MWPW-xxxx - Summarize changes in 50 characters or less
 Resolves: [MWPW-NUMBER](MWPW-URL)
 
 **Test URLs:**
-- Before: https://main--milo--adobecom.hlx.page/?martech=off
+- Before: https://stage--milo--adobecom.hlx.page/?martech=off
 - After: https://<branch>--milo--adobecom.hlx.page/?martech=off
 ```
 
