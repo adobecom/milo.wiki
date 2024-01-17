@@ -3,6 +3,9 @@ There are times when a "breaking change" is required. This would mean that conte
 ### Discussion
 All avenues should be explored and discussed between the affected teams (engineering, gwp, seo, etc.). It's important to get an approved and agreed upon path forward before making any changes that could break existing content. **It cannot be overstated how expensive content changes in SharePoint are. There simply isn't good standardized tooling (yet) to do any sort of bulk changes to content.**
 
+### Breadth of changes required
+Due to the reach of Milo content, teams will need to identify what content is impacted by the breaking change. This can be as simple as asking in Slack, using RUM data to see if a block is being used on live pages, or doing searches for content in SharePoint.
+
 ### Mitigation
 There's not always a clear cut way to solve a potentially breaking change, but here are some considerations:
 
