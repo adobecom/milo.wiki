@@ -8,7 +8,7 @@
 
 ## Merge PR to Stage
 * when merging, use 'Squash' option
-<img width="442" alt="image" src="https://github.com/adobecom/milo/assets/6617234/6f08aeba-3882-4f3b-bdd1-f49badc821d5">
+<img width="313" alt="image" src="https://github.com/adobecom/milo/assets/6617234/0f30c44e-c025-44e4-95cf-f5dbb26a550e">
 
 
 ## Merge PR to Main
