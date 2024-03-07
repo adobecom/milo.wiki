@@ -19,3 +19,6 @@
 * when merging, use 'Merge Commit' option
 <img width="345" alt="image" src="https://github.com/adobecom/milo/assets/6617234/d7714a74-79dc-4380-9b2c-baef473c365e">
 
+## PR Limits
+Each merge from stage -> main can contain a maximum of 3 PRs. (This is a flexible arbitrarily decided number, that's up for [discussions](https://github.com/orgs/adobecom/discussions) and we can increase or decrease this given good arguments and community agreement)
+Any zero-impact PR can be included on top of the 3 PRs per stage & main sync.
