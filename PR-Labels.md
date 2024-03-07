@@ -10,6 +10,10 @@ Every PR MUST have one of these 3 labels:
 
 **needs-verification** = this PR needs to be tested before getting merged
 
+**high priority** = this PR needs to have a corresponding Jira ticket with the priority of Blocker, Critical or Major. It can also be a engineering dependency that will postpone other developments
+
+**ready for stage** = this PR has been looked at approved by PM, design, GWP, etc. It is also verified and has 2 code reviews. 
+
 ### Communication Labels
 
 There are 3 labels that will trigger emails that contain the PR title and description.
