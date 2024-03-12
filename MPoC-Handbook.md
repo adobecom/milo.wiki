@@ -23,3 +23,6 @@
 Each merge from stage -> main can contain a maximum of 3 PRs. (This is a flexible arbitrarily decided number, that's up for [discussions](https://github.com/orgs/adobecom/discussions) and we can increase or decrease this given good arguments and community agreement)
 
 Any zero-impact PR can be included on top of the 3 PRs per stage -> main sync.
+
+## High Priority Label
+The _high priority_ label takes precedence when deciding which PRs to merge. Every _high priority_ PR needs a reasonable explanation on why it is _high priority_ and gets merged faster than other PRs. (Is it a blocker? Is it a major bug? Is there an important deadline?)
