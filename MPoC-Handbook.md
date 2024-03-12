@@ -6,6 +6,9 @@
 * filter by 'Ready for Stage' label
 * sort asc by creation date
 
+## PRs with failing checks
+Remove the `Ready for Stage` label and link to this [discussion](https://github.com/orgs/adobecom/discussions/997) to educate the PR initiator on how to get all checks passing. PRs with failing checks are not qualified for being merged.
+
 ## Merge PR to Stage
 * when merging, use 'Squash' option
 <img width="313" alt="image" src="https://github.com/adobecom/milo/assets/6617234/0f30c44e-c025-44e4-95cf-f5dbb26a550e">
