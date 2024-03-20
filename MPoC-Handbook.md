@@ -31,7 +31,7 @@ Any zero-impact PR can be included on top of the 3 PRs per stage -> main sync.
 The _high priority_ label takes precedence when deciding which PRs to merge. Every _high priority_ PR needs a reasonable explanation on why it is _high priority_ and gets merged faster than other PRs. (Is it a blocker? Is it a major bug? Is there an important deadline?)
 
 ## Stage is out of sync with main
-This has happened before and is often because the main branch has a commit which the stage branch doesn't. It can be because someone squashed and merged stage to main, which creates a new squashed commit on main, but with no reference to the stage branch. It can be because changes were made directly to main which were not made to stage (this should technically never happen, but is has).
+This has happened before and is often because the main branch has a commit which the stage branch doesn't. It can be because someone squashed and merged stage to main, which creates a new squashed commit on main, but with no reference to the stage branch. It can be because changes were made directly to main which were not made to stage (this should technically never happen, but it has).
 Whatever the reason, the way to resolve this desync is by doing the following: 
 1. Pull both stage & main
 2. Create a new branch from stage. Let's call it main-to-stage-sync
