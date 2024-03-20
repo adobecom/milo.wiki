@@ -1,4 +1,3 @@
-# **MILO Stage Process**
 # **Hours of Operation** 
 Pull Request should only be merged into the **main** branch during these hours.
 
