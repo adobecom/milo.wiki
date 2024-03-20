@@ -35,5 +35,5 @@ This has happened before and is often because the main branch has a commit which
 Whatever the reason, the way to resolve this desync is by doing the following: 
 1. Pull both stage & main
 2. Create a new branch from stage. Let's call it main-to-stage-sync
-3. Merge the main branch into the stage branch
+3. Merge the main branch into the main-to-stage-sync branch
 4. Create a PR to get this merged to stage. Here it is **extremely important**, that the merge is not squash merged into stage. It must be normally merged. This is because you're creating a new bundled commit when you squash and losing the reference to the commit hash/es on main that stage needs to see. Otherwise the stage branch won't have a way to know that it has all the commits from main.   
