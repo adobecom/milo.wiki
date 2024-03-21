@@ -53,6 +53,7 @@ In this example you can see 1 check failed and a reason given. 
 When a Pull Request is raised against **main** the follow must happen:
 
 - The "Ready for Main" label is applied.
+- the "run-nala" label is applied
 - All SOTs are assigned to it. 
 - The description should list all the PRs included in the batch.
 
