@@ -17,6 +17,7 @@ Remove the `Ready for Stage` label and link to this [discussion](https://github.
 ## Create PR Stage -> Main
 * if the feature PR had the label 'new-feature', please add the same on the release PR (Stage -> Main)
 * if the feature PR had the label 'trivial', Stage -> Main PR can be merged without SOT approves
+* add the 'run-nala' label to the PR so our automatic integration tests are run. 
 
 ## Merge PR to Main
 * when merging, use 'Merge Commit' option
