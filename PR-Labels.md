@@ -2,17 +2,19 @@
 
 ### Required Labels
 
-Every PR MUST have one of these 3 labels:
+Every PR MUST have one of these 4 labels:
 
 **verified** = it's been tested by someone (that isn't the PR requestor)
 
-**trivial** = no one needs to test this
+**trivial** = small and uncomplicated adjustments, which should still be tested but can be included easier in a stage batch
 
 **needs-verification** = this PR needs to be tested before getting merged
 
+**zero-impact** = Purely technical change (Unit tests, Github Actions, automation, etc. - NO consumer facing CSS/JS/Code)
+
 **high priority** = this PR needs to have a corresponding Jira ticket with the priority of Blocker, Critical or Major. It can also be a engineering dependency that will postpone other developments
 
-**ready for stage** = this PR has been looked at approved by PM, design, GWP, etc. It is also verified and has 2 code reviews. 
+**Ready for Stage** = this PR has been looked at approved by PM, design, GWP, etc. It is also verified and has 2 code reviews. 
 
 ### Communication Labels
 
