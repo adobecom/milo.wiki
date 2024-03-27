@@ -12,9 +12,10 @@ Every PR MUST have one of these 4 labels:
 
 **zero-impact** = Purely technical change (Unit tests, Github Actions, automation, etc. - NO consumer facing CSS/JS/Code)
 
-**high priority** = this PR needs to have a corresponding Jira ticket with the priority of Blocker, Critical or Major. It can also be a engineering dependency that will postpone other developments
+### Extra Labels
+**Ready for Stage** = this PR has been looked at approved by PM, design, GWP, etc. It is also verified and has 2 code reviews. This NEEDS to be applied to get merged to stage and production after ALL checks and reviews have passed.
 
-**Ready for Stage** = this PR has been looked at approved by PM, design, GWP, etc. It is also verified and has 2 code reviews. 
+**high priority** = this PR needs to have a corresponding Jira ticket with the priority of Blocker, Critical or Major. It can also be a engineering dependency that will postpone other developments
 
 ### Communication Labels
 
