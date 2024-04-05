@@ -6,7 +6,7 @@
 - [Personnel](#milopointofcontact\(mpoc\)-personnel)
 - [Communication](#milopointofcontact\(mpoc\)-communication)
 ## <a name="milopointofcontact(mpoc)-overview"></a>**Overview**
-The web platform team provides 24/7 on-call support for all things required to keep the MILO pipe up and running smoothly.
+The web platform team provides weekly on-call support for all things required to keep the MILO Stage process up and running smoothly.
 
 Engineering personnel are on call for one-week at a time with a 7 or 10 hour shift in India, Europe and the US.
 
@@ -14,9 +14,9 @@ Engineering personnel are on call for one-week at a time with a 7 or 10 hour shi
 - Europe (Basel): **2:30am - 9:30am PST** / 11:30am - 6:30pm CET 
 - US (San Jose):  **9:30am - 7:30pm PST**
 
-If you will not be available for on-call duties, find a find your replacement!!!
+If you will not be available for on-call duties, find your replacement!!!
 
-You will need to setup pager duty to get notifications: [Pager Duty Setup](https://wiki.corp.adobe.com/display/WCMSOps/Pager+Duty+Setup) this is being replaced by ServiceNow in the near future.
+To see the MPoC schedule you'll need access to [Adobe ServiceNow](https://wiki.corp.adobe.com/display/ASM/Adobe+On-Call+Documentation). This will help get you on the platform and setup the mobile app.
 ## <a name="milopointofcontact(mpoc)-responsibilities"></a>**Responsibilities**
 - Make decisions on which CSO Guideline should be followed 
 - Unblock the team with GitHub related messes 
