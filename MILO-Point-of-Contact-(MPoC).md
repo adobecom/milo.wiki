@@ -1,5 +1,6 @@
 # **MILO Point of Contact (MPoC)**
 - [Overview](#milopointofcontact\(mpoc\)-overview)
+- [Am I the MPoC](#milopointofcontact(mpoc)-amimpoc)
 - [Responsibilities](#milopointofcontact\(mpoc\)-responsibilities)
 - [CSO Guidelines](#milopointofcontact\(mpoc\)-csoguidelines)
 - [Sign-Off Teams a.k.a T1 Consumers](#milopointofcontact\(mpoc\)-sign-offteamsa.k.at1consumers)
@@ -17,6 +18,12 @@ Engineering personnel are on call for one-week at a time with a 7 or 10 hour shi
 If you will not be available for on-call duties, find your replacement!!!
 
 To see the MPoC schedule you'll need access to [Adobe ServiceNow](https://wiki.corp.adobe.com/display/ASM/Adobe+On-Call+Documentation). This will help get you on the platform and setup the mobile app.
+## <a name="milopointofcontact(mpoc)-amimpoc"></a>**Am I the MPoC?**
+Every week the MPoC changes. Your schedule can be found [here](https://adobe.service-now.com/x/adosy/on-call/home), you will also be notified via email 2 days before your shit starts.
+[India Schedule ](https://adobe.service-now.com/x/adosy/on-call/calendar/a792132a93d546907d5e3c366aba1046)
+[Europe Schedule](https://adobe.service-now.com/x/adosy/on-call/calendar/b03a3d92971186d0eedeba66f053af74) 
+[US Schedule](https://adobe.service-now.com/x/adosy/on-call/calendar/0f24f59e979d46d0eedeba66f053af98)
+
 ## <a name="milopointofcontact(mpoc)-responsibilities"></a>**Responsibilities**
 - Make decisions on which CSO Guideline should be followed 
 - Unblock the team with GitHub related messes 
