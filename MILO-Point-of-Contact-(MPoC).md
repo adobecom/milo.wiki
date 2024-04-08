@@ -44,7 +44,7 @@ With either option there is a high likelihood that there will be something on **
 |**Team**|**Manager**|**Lead Eng**|**Lead QE**|
 | :-: | :-: | :-: | :-: |
 |Document Cloud (Syltherin)|[Sylvain Ronsain](file:///C:/display/~ronsain) |[Blaine Gunn](file:///C:/display/~gunn) |[James Tsay](file:///C:/display/~tsay) |
-|Creative Cloud|[David Strong](file:///C:/display/~dstrong) [Saloni Jain](file:///C:/display/~saljain) |[Ruchika Sinha](file:///C:/display/~tek10248) |[Sigadam Venkata Ramesh](file:///C:/display/~venkatas) |
+|Creative Cloud|[David Strong](file:///C:/display/~dstrong) [Saloni Jain](file:///C:/display/~saljain) |[Ruchika Sinha](file:///C:/display/~tek10248) Amit Sarangi Aishwarya Mathuria|[Sigadam Venkata Ramesh](file:///C:/display/~venkatas) |
 |Homepage (Warriors)|[Sylvain Ronsain](file:///C:/display/~ronsain) |[Ilyas Stephane Turkben](file:///C:/display/~tuerkben) [Sean Choi](file:///C:/display/~seanchoi) |[Reuben Royce Noronha](file:///C:/display/~noronha) |
 |MIQ (Thor)|<p>[Erich Champion](file:///C:/display/~echampio) </p><p>[Jed Michnowicz](file:///C:/display/~jmichnow) </p>|[Cody Lloyd](file:///C:/display/~colloyd) [Brad Johnson](file:///C:/display/~bradjohn) [Jacky Sun](file:///C:/display/~xiasun) |[Josias Vargas](file:///C:/display/~ste24265) |
 |BAcom (Magma)|[Derron Fairbanks](file:///C:/display/~dfairban)|[Brandon Marshall](file:///C:/display/~bmarshal)[Jason Slavin](file:///C:/display/~slavin) [Megan Thomas](file:///C:/display/~methomas) |<p>[Dennis Li](file:///C:/display/~denli) </p><p>(If Dennis is OOO, contact [Megan Thomas](file:///C:/display/~methomas)) </p>|
