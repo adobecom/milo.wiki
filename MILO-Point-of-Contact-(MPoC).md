@@ -81,7 +81,6 @@ With either option there is a high likelihood that there will be something on **
 |[Mariia Lukianets](file:///C:/display/~lukianet) |3ch023|
 |[Denis Vlassenko](file:///C:/display/~vlassenko) |vladen|
 |[Victor Hargrave](file:///C:/display/~vhargrave) |vhargrave|
-|[Jean-Christophe Kautzmann](file:///C:/display/~jkautzma)|jckautzmann|
 
 **US**
 
