@@ -6,7 +6,9 @@ Pull Request should only be merged into the **main** branch during these hours.
 |India - **IST**|Monday, 9am |Friday, 4:30am|
 |Basel - **CET**|Monday, 4:30am|Friday, 12am|
 |San Jose - **PST**|Sunday, 8:30pm|Thursday, 3pm|
-# **Communications**
+# **Communications** 
+🚨 For the latest changes to MILO Stage Process please see the [Office Hours Summary](https://wiki.corp.adobe.com/display/WP4/MILO+Stage+Office+Hours).
+
 Most of the comms will happen in slack. 
 
 #milo-stage
