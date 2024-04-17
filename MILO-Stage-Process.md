@@ -74,9 +74,13 @@ Some task they handle are:
 - Remind the SOTs to get the reviews of the PRs into **main**  done in a timely manner.
 - Remind the broader team to get their regular PRs done.
 
-More on their roles, responsibilities and **schedule** can be found [here](https://wiki.corp.adobe.com/pages/viewpage.action?pageId=3096561529#MILOPointofContact\(MPoC\)-Responsibilities). 
-A full list of MPoCs can be found [here](https://wiki.corp.adobe.com/pages/viewpage.action?pageId=3096561529#MILOPointofContact\(MPoC\)-Personnel).
+More on their roles, responsibilities and **schedule** can be found [here](https://github.com/adobecom/milo/wiki/MILO-Point-of-Contact-(MPoC)). 
+A full list of MPoCs can be found [here](https://github.com/adobecom/milo/wiki/MILO-Point-of-Contact-(MPoC)#milopointofcontact(mpoc)-personnel).
 There is a MPoC for the 3 major time zones. (IST, CET and PST)
+
+[MPoC Wiki](https://github.com/adobecom/milo/wiki/MILO-Point-of-Contact-(MPoC))
+[MPoc Handboo](https://github.com/adobecom/milo/wiki/MPoC-Handbook)k
+
 # **Sign-Off Teams**
 Sign-Off teams are responsible for approving PRs before they are merged from **stage** to **main**. 
 Their only focus is confirming that the new changes don't break their site. Any other questions about the feature, it's usage, etc should have been addressed before the merge. 
