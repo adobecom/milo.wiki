@@ -15,6 +15,8 @@ Engineering personnel are on call for one-week at a time with a 7 or 10 hour shi
 - Europe (Basel): **2:30am - 9:30am PST** / 11:30am - 6:30pm CET 
 - US (San Jose):  **9:30am - 7:30pm PST**
 
+First time as the MPoC, take a few minutes to browse the [MPoC Handbook](https://github.com/adobecom/milo/wiki/MPoC-Handbook) for tips, tricks, etc.
+
 If you will not be available for on-call duties, find your replacement!!!
 
 To see the MPoC schedule you'll need access to [Adobe ServiceNow](https://wiki.corp.adobe.com/display/ASM/Adobe+On-Call+Documentation). This will help get you on the platform and setup the mobile app.
