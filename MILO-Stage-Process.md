@@ -79,7 +79,8 @@ A full list of MPoCs can be found [here](https://github.com/adobecom/milo/wiki/M
 There is a MPoC for the 3 major time zones. (IST, CET and PST)
 
 [MPoC Wiki](https://github.com/adobecom/milo/wiki/MILO-Point-of-Contact-(MPoC))
-[MPoc Handboo](https://github.com/adobecom/milo/wiki/MPoC-Handbook)k
+
+[MPoc Handbook](https://github.com/adobecom/milo/wiki/MPoC-Handbook)
 
 # **Sign-Off Teams**
 Sign-Off teams are responsible for approving PRs before they are merged from **stage** to **main**. 
