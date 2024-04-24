@@ -58,6 +58,7 @@ When a Pull Request is raised against **main** the follow must happen:
 - the "run-nala" label is applied
 - All SOTs are assigned to it. 
 - The description should list all the PRs included in the batch.
+- Do **NOT** add the "needs-verification" label, it's redundant. 
 
 Pull Request should only be merged into the **main** branch after sign off has been given from at least 4 out of the 5 the Sign-Off Teams (SOTs). 
 SOTs will add their respective sign-off labels to signal they are happy with the release to go live. They may also approve the PR, but the SOT label is the true signifier.
