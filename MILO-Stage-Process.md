@@ -23,7 +23,7 @@ This is where MPoCs go to hand over operations when their shifts end. 
 #milo-dev
 This is where general conversation happens for non-stage affairs. 
 # **Pull Request to Stage Branch** 
-This process is the same as its always been (when we went straight to main) with a few extra steps. 
+This process is the [same](https://github.com/orgs/adobecom/discussions/997) as its always been (when we went straight to main) with a few extra steps. 
 Simply raising the PR doesn't mean it's on track to be merge into the **stage** branch. 
 For a PR to be merged into **stage** the follow must happen:
 
@@ -32,6 +32,7 @@ For a PR to be merged into **stage** the follow must happen:
 - Stakeholders (PMs, Designers, Collaborating teams, etc.) have approved the feature, fix, etc. when applicable use the feature branch for this.
 - The PR has been verified and the "verified" label is applied.
 - The "Ready for Stage" label is applied.
+- IF it's a potential feature breaking change add the "Feature Breaking" label.
 
 Exceptions for a PR to be merged into **stage**:
 
