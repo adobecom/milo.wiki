@@ -32,7 +32,7 @@ For a PR to be merged into **stage** the follow must happen:
 - Stakeholders (PMs, Designers, Collaborating teams, etc.) have approved the feature, fix, etc. when applicable use the feature branch for this.
 - The PR has been verified and the "verified" label is applied.
 - The "Ready for Stage" label is applied.
-- IF it's a potential feature breaking change add the "Feature Breaking" label.
+- IF it's a potential feature breaking change add the "high-impact" label.
 
 Exceptions for a PR to be merged into **stage**:
 
