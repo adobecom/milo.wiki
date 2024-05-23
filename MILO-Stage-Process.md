@@ -22,47 +22,12 @@ This is where MPoCs go to hand over operations when their shifts end. 
 
 #milo-dev
 This is where general conversation happens for non-stage affairs. 
-# **Pull Request to Stage Branch** 
-This process is the [same](https://github.com/orgs/adobecom/discussions/997) as its always been (when we went straight to main) with a few extra steps. 
-Simply raising the PR doesn't mean it's on track to be merge into the **stage** branch. 
-For a PR to be merged into **stage** the follow must happen:
-
-- All checks have passed. 
-  - If a check is unable to pass a comment needs to be made in the PR explaining why. 
-- Stakeholders (PMs, Designers, Collaborating teams, etc.) have approved the feature, fix, etc. when applicable use the feature branch for this.
-- The PR has been verified and the "verified" label is applied.
-- The "Ready for Stage" label is applied.
-- IF it's a potential feature [breaking changes](https://github.com/adobecom/milo/wiki/Breaking-changes) add the "high-impact" label.
-
-Exceptions for a PR to be merged into **stage**:
-
-- "zero impact" label is applied.
-- "new-feature" label is applied.
-- "trivial" label is applied.
-- CSO.
-
-*Only [MPoCs](https://github.com/orgs/adobecom/teams/mpoc) and [Admins](https://github.com/orgs/adobecom/teams/admins) are permitted to merge PRs into **stage**.* Please do not abuse this 🙏🏾
-
-Once the PR is marked as ready to be merged it will be placed in a first in/first out (FIFO) queue. From here it will be merged into **stage**. 
-We are currently allow around a maximum 4 PRs to be merged into stage at any given time. These PRs should have no over lapping code to make reverting painless when needed. 
-PRs are not permitted to stay stage for more than 24 hours. After 24 hours it will be removed and sent to the back of the queue. This is why it's important PRs on stage are truly ready!
-When a PR is merge into **stage** it is consider finished in most scenarios. From this point the SOTs will simply confirm it's not breaking their sites and approve it move on to production. 
-
-
-Example PR into [**stage**](https://github.com/adobecom/milo/pull/1952). 
-In this example you can see 1 check failed and a reason given. 
+# **Pull Request to Stage & Main Branch** 
+Please carefully read those two discussions to get started: https://github.com/orgs/adobecom/discussions/2206 & https://github.com/orgs/adobecom/discussions/997
 
 # **Pull Request to Main Branch** 
-When a Pull Request is raised against **main** the follow must happen:
-
-- The "Ready for Main" label is applied.
-- the "run-nala" label is applied
-- All SOTs are assigned to it. 
-- The description should list all the PRs included in the batch.
-- Do **NOT** add the "needs-verification" label, it's redundant. 
-
 Pull Request should only be merged into the **main** branch after sign off has been given from at least 4 out of the 5 the Sign-Off Teams (SOTs). 
-SOTs will add their respective sign-off labels to signal they are happy with the release to go live. They may also approve the PR, but the SOT label is the true signifier.
+SOTs will add their respective sign-off labels to signal they are happy with the release to go live.
 
 Once the "Ready for Main" is merged the process will begin again. 
 
