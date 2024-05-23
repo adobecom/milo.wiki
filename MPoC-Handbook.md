@@ -9,4 +9,4 @@ Remove the `Ready for Stage` label and link to this [discussion](https://github.
 <img width="345" alt="image" src="https://github.com/adobecom/milo/assets/6617234/d7714a74-79dc-4380-9b2c-baef473c365e"> after 4 SOT sign offs have been added to a stage->main PR.
 
 ## CSOs
-Due to the shipped automation MPoCs will only need to step in, in CSO cases. The [automation discussion](https://github.com/orgs/adobecom/discussions/2206) offers guidance on how to proceed during a CSO.
+Due to the shipped automation MPoCs will only need to step in, in CSO cases and to merge to production. The [automation discussion](https://github.com/orgs/adobecom/discussions/2206) offers guidance on how to proceed during a CSO.
