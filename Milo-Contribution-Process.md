@@ -1,8 +1,7 @@
 ### Contributing. Your guide from branch to stage to production
-To start out with, you should be reading the wiki on [submitting PRs](https://github.com/adobecom/milo/wiki/Submitting-PRs).
-Secondly, there is a lengthy discussion about the [stage process](https://github.com/orgs/adobecom/discussions/2206) we have implemented.
+To start out with, you should be reading the wiki on [submitting PRs](https://github.com/adobecom/milo/wiki/Submitting-PRs) & there is a lengthy discussion about the [stage process](https://github.com/orgs/adobecom/discussions/2206) we have implemented as well as an [announcement](https://github.com/orgs/adobecom/discussions/2302) from the milo core team.
 
-Let's will highlight the two most important aspects here:
+Let's will highlight the most important aspects here:
 
 ### Getting your code to production
 - Devs: open PR, get 2 reviews, all Github checks pass, assign QE
@@ -18,3 +17,11 @@ Let's will highlight the two most important aspects here:
 - Create a PR to merge into stage with the fix or production-PR-revert
 - Get 2 approvals on it or an admin can insta merge after tests are green & then you can manually trigger the [workflow](https://github.com/adobecom/milo/actions/workflows/merge-to-stage.yaml)
 - Try to get the fix tested, but in a CSO case it's fine to simply apply the 4 SOT labels and let the [process](https://github.com/adobecom/milo/actions/workflows/merge-to-main.yaml) or an admin merge into main.
+
+### Allowing for exceptions
+There is an ongoing [discussion](https://github.com/orgs/adobecom/discussions/2394) which we'd love you to chime in on
+
+### PR Labels
+  - Every PR must be tested. QE should apply the 'Ready for Stage' label only after a PR has received approvals, all checks have passed, and testing is complete.
+  - The 'high impact' label will trigger a message in #milo-community & #milo-changelog for PRs that require additional review from consumers, GWP, design, etc.
+  - The 'high priority' label will prioritize PRs in the merge queue. Please reserve this label for JIRA BLOCKERS only.
