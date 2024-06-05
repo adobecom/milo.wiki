@@ -15,8 +15,8 @@ Let's will highlight the most important aspects here:
 ### CSO 
 - Revert stage batch or the PR that causes the CSO. Go on the merged PR(s) and click the "revert" button. (Notify folks to re-open their PRs afterwards)
 - Create a PR to merge into stage with the fix or production-PR-revert
-- Get 2 approvals on it or an admin can insta merge after tests are green & then you can manually trigger the [workflow](https://github.com/adobecom/milo/actions/workflows/merge-to-stage.yaml)
-- Try to get the fix tested, but in a CSO case it's fine to simply apply the 4 SOT labels and let the [process](https://github.com/adobecom/milo/actions/workflows/merge-to-main.yaml) or an admin merge into main.
+- Get 2 approvals on it or an admin can insta merge after tests are green & then you can manually trigger the [merge to stage workflow](https://github.com/adobecom/milo/actions/workflows/merge-to-stage.yaml)
+- Try to get the fix tested, but in a CSO case it's fine to simply apply the 4 SOT labels and let the [merge to main workflow](https://github.com/adobecom/milo/actions/workflows/merge-to-main.yaml) or an admin merge into main.
 
 ### Allowing for exceptions
 There is an ongoing [discussion](https://github.com/orgs/adobecom/discussions/2394) which we'd love you to chime in on
