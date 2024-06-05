@@ -22,6 +22,6 @@ Let's will highlight the most important aspects here:
 There is an ongoing [discussion](https://github.com/orgs/adobecom/discussions/2394) which we'd love you to chime in on
 
 ### PR Labels
-  - Every PR must be tested. QE should apply the 'Ready for Stage' label only after a PR has received approvals, all checks have passed, and testing is complete.
-  - The 'high impact' label will trigger a message in #milo-community & #milo-changelog for PRs that require additional review from consumers, GWP, design, etc.
-  - The 'high priority' label will prioritize PRs in the merge queue. Please reserve this label for JIRA BLOCKERS only.
+  - Every PR must be tested. QE should apply the **'Ready for Stage'** label only after a PR has received approvals, all checks have passed, and testing is complete.
+  - The **'high impact'** label will trigger a message in #milo-community & #milo-changelog for PRs that require additional review from consumers, GWP, design, etc.
+  - The **'high priority'** label will prioritize PRs in the merge queue. Please reserve this label for JIRA BLOCKERS only.
