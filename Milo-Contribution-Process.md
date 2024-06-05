@@ -1,0 +1,20 @@
+### Contributing. Your guide from branch to stage to production
+To start out with, you should be reading the wiki on [submitting PRs](https://github.com/adobecom/milo/wiki/Submitting-PRs).
+Secondly, there is a lengthy discussion about the [stage process](https://github.com/orgs/adobecom/discussions/2206) we have implemented.
+
+Let's will highlight the two most important aspects here:
+
+### Getting your code to production
+- Devs: open PR, get 2 reviews, all Github checks pass, assign QE
+- QE: apply "Ready for Stage" label after testing
+- If the conditions ☝️ pass (reviews, checks, label) the PR will automatically be queued to be merged into Stage 
+- Once a stage "batch" PR gets created, the batch gets merged on India/EU/US work hours once 4 SOT sign offs are provided & checks are passing
+
+### Fixing prod bugs
+- Bug on prod: Open PR to revert PR or batch and restart at "TL:DR; Devs"
+
+### CSO 
+- Revert stage batch or the PR that causes the CSO. Go on the merged PR(s) and click the "revert" button. (Notify folks to re-open their PRs afterwards)
+- Create a PR to merge into stage with the fix or production-PR-revert
+- Get 2 approvals on it or an admin can insta merge after tests are green & then you can manually trigger the [workflow](https://github.com/adobecom/milo/actions/workflows/merge-to-stage.yaml)
+- Try to get the fix tested, but in a CSO case it's fine to simply apply the 4 SOT labels and let the [process](https://github.com/adobecom/milo/actions/workflows/merge-to-main.yaml) or an admin merge into main.
