@@ -9,6 +9,8 @@ Let's will highlight the most important aspects here:
 - If the conditions ☝️ pass (reviews, checks, label) the PR will automatically be queued to be merged into Stage 
 - Once a stage "batch" PR gets created, the batch gets merged on India/EU/US work hours once 4 SOT sign offs are provided & checks are passing
 
+_Note: The "queue" is not obvious, but you can investigate the most recent [workflow runs](https://github.com/adobecom/milo/actions/workflows/merge-to-stage.yaml) to see why your PR was merged or not._
+
 ### Fixing prod bugs
 - Bug on prod: Open PR to revert PR or batch and restart at "TL:DR; Devs"
 
