@@ -12,7 +12,7 @@ Let's will highlight the most important aspects here:
 _Note: The "queue" is not obvious, but you can investigate the most recent [workflow runs](https://github.com/adobecom/milo/actions/workflows/merge-to-stage.yaml) to see why your PR was merged or not. If still unsure, reach out to #milo-dev_
 
 ### Fixing prod bugs
-- Bug on prod: Open PR to revert PR or batch and restart at "TL:DR; Devs"
+- Bug on prod: Open PR to revert PR or batch and restart at "Getting your code to production"
 
 ### CSO 
 - Revert stage batch or the PR that causes the CSO. Go on the merged PR(s) and click the "revert" button. (Notify folks to re-open their PRs afterwards)
