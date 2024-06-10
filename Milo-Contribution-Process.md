@@ -4,7 +4,7 @@ To start out with, you should be reading the wiki on [submitting PRs](https://gi
 Let's highlight the most important aspects here:
 
 ### Getting your code to production
-- Devs: open PR, get 2 reviews, all Github checks pass, assign QE
+- Devs: open PR, 2 developer approvals, green light from PM & Consonant, all Github checks pass, assign QE
 - QE: apply "Ready for Stage" label after testing
 - If the conditions ☝️ pass (reviews, checks, label) the PR will automatically be queued to be merged into Stage 
 - Once a stage "batch" PR gets created, the batch gets merged on India/EU/US working hours once 4 SOT sign offs are provided & checks are passing
