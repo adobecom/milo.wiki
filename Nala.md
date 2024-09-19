@@ -36,7 +36,7 @@ NALA test contains 3 main files
    * Validates the test cases/specs
    * Runs on different platforms or browsers ( UI, Debug and Headless mode)
 
-![image](https://github.com/user-attachments/assets/03a0d1a9-5b6f-4539-b6df-563e480c7988)
+![image](https://github.com/user-attachments/assets/2f78eade-d47d-4e33-8082-2e0d6f55f137)
 
 ## Nala Tests
 
