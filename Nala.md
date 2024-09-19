@@ -1,6 +1,5 @@
-<img width="600" alt="nala" src="https://user-images.githubusercontent.com/1972095/196048696-62bd0f4a-adf9-455f-bf12-29e6cc7a6290.png">
 
-Automated E2E and integration testing of Milo-based projects.
+## NALA: Automated E2E and integration testing of Milo-based projects.
 
 
 * End-to-End UI Automation Framework for Milo and Milo-based Projects
