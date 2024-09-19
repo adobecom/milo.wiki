@@ -66,14 +66,14 @@ NALA Test creation is Quick and Easy:
    * `.spec.js` for adding test cases/specs
    * `.test.js` for validating test case/specs
 
-* **Code Snippets:** Use below code snippets commands to create required page objects, specs and tests
+* **Code Snippets:** Use below code snippets commands to create required page objects, specs, and tests
    * `create nala page`
    * `create nala spec`
    * `add nala spec`
    * `create nala test`
    * `add nala test`
 
-* **Test Pages:** For the first time, create the following files, and then update or add specs and tests/test steps
+* **Test Pages:**
    * Test pages needs to created under `draft>>nala` folder in share point.
 
 ## Nala test run
