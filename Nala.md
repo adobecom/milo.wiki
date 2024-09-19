@@ -1,5 +1,5 @@
 
-## NALA Introduction: 
+## NALA Introduction
 
 Automated E2E UI testing of Milo-based projects.
 
@@ -11,7 +11,7 @@ Automated E2E UI testing of Milo-based projects.
 * Supports running UI tests on PR branches via GitHub Actions, Circle Ci, and Jenkins for PR approvals
 
 
-## Nala Directory Structure:
+## Nala Directory Structure
 
 NALA folder contains all UI tests
 * **Block folder:** Contains tests for all Milo blocks.
@@ -21,7 +21,7 @@ NALA folder contains all UI tests
 
    ![image](https://github.com/user-attachments/assets/280792ed-6251-434d-b53f-688ff4558ddc)
 
-## Nala Test Structure:
+## Nala Test Structure
 
 NALA test contains 3 main files
 * **.page.js:**
@@ -38,7 +38,7 @@ NALA test contains 3 main files
 
 ![image](https://github.com/user-attachments/assets/03a0d1a9-5b6f-4539-b6df-563e480c7988)
 
-## Nala Tests:
+## Nala Tests
 
 * **.page.js (page object):**
 
@@ -57,7 +57,7 @@ NALA test contains 3 main files
    ![image](https://github.com/user-attachments/assets/3aec8f04-6d1f-4924-a632-3dda22483192)
 
 
-## Nala test creation:
+## Nala test creation
 
 NALA Test creation is Quick and Easy:
 
@@ -76,7 +76,7 @@ NALA Test creation is Quick and Easy:
 * **Test Pages:** For the first time, create the following files, and then update or add specs and tests/test steps
    * Test pages needs to created under `draft>>nala` folder in share point.
 
-## Nala test run:
+## Nala test run
 
 NALA tests can be run in the following modes on multiple browsers (Chrome, Firefox, Web Kit, etc.), platforms (Linux, Windows, macOS, etc.), and application environments ( local, libs, stage, main, feature-branch, etc.).
 
@@ -94,7 +94,7 @@ NALA tests can be run in the following modes on multiple browsers (Chrome, Firef
    * Run test on milolibs `( GitHub Actions)`
    * Run test on Circle Ci `( inside adobe n/w)`
 
-## Nala Run command:
+## Nala Run command
 
 * **`npm run nala <env> [options]`**
    * Env: `[local | libs | stage | etc. ] default: local`
