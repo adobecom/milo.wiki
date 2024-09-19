@@ -1,5 +1,7 @@
 
-## NALA: Automated E2E UI testing of Milo-based projects.
+## NALA Introduction: 
+
+Automated E2E UI testing of Milo-based projects.
 
 * End-to-End UI Automation Framework for Milo and Milo-based Projects
 * Built around the Microsoft Playwright tool
@@ -55,5 +57,55 @@ NALA test contains 3 main files
    ![image](https://github.com/user-attachments/assets/3aec8f04-6d1f-4924-a632-3dda22483192)
 
 
+## Nala test creation:
 
+NALA Test creation is Quick and Easy:
 
+* **Test Scripts:** For the first time, create the following files, and then update or add specs and tests/test steps
+   * `.page.js` for page selectors/ locator
+   * `.spec.js` for adding test cases/specs
+   * `.test.js` for validating test case/specs
+
+* **Code Snippets:** Use below code snippets commands to create required page objects, specs and tests
+   * `create nala page`
+   * `create nala spec`
+   * `add nala spec`
+   * `create nala test`
+   * `add nala test`
+
+* **Test Pages:** For the first time, create the following files, and then update or add specs and tests/test steps
+   * Test pages needs to created under `draft>>nala` folder in share point.
+
+## Nala test run:
+
+NALA tests can be run in the following modes on multiple browsers (Chrome, Firefox, Web Kit, etc.), platforms (Linux, Windows, macOS, etc.), and application environments ( local, libs, stage, main, feature-branch, etc.).
+
+* **Headless mode**
+* **UI Mode**
+* **Debug mode**
+
+* **Running Tests**
+   * Run/debug tests on localhost `(https://localhost:3000/)`
+   * Run/debug tests on libs `(https://localhost:6456)`
+   * Run/debug tests on feature branch `( https://feature-branch--milo--adobecom/)`
+   * Run/debug test with `?milolibs=<>`
+   * Run tests on the PR branch `( GitHub Actions)`
+   * Run tests on stage, main branches `( GitHub Actions)`  
+   * Run test on milolibs `( GitHub Actions)`
+   * Run test on Circle Ci `( inside adobe n/w)`
+
+## Nala Run command:
+
+* **`npm run nala <env> [options]`**
+   * Env: `[local | libs | stage | etc. ] default: local`
+   * Options: 
+      * `browser=<chrome|firefox|webkit>`           _Browser to use (default: chrome)_
+      * `device=<desktop|mobile>`                   _Device (default: desktop)_
+      * `test=<.test.js>`                           _Specific test file to run (runs all tests in the file)_
+      * -g, --g=<@tag>                              _Tag to filter tests by annotations ex: @test1 @accordion @marquee_
+      * mode=<headless|ui|debug|headed>             _Mode (default: headless) _
+      * config=<config-file>                        _Configuration file (default: Playwright default)_
+      * project=<project-name>                      _Project configuration (default: milo-live-chromium)
+      * milolibs=<local|prod|feature|any|>          _Milolibs?=<env> 
+
+.
