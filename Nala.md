@@ -109,3 +109,41 @@ NALA tests can be run in the following modes on multiple browsers (Chrome, Firef
       * milolibs=<local|prod|feature|any|>          _Milolibs?=<env> 
 
 .
+
+## Nala Accessibility Testing
+
+### Accessibility Testing 
+
+* Evaluate web or mobile apps for accessibility by users with diverse abilities and disabilities
+
+* The goal is to provide an inclusive, equitable experience for all users, regardless of physical, sensory, cognitive, or technological & compliance with global accessibility guidelines and legal requirements across the regions.
+
+### Key aspects of Accessibility testing
+
+* Screen Reader Compatibility
+* Keyboard Navigation
+* Color Contrast
+* Text Alternatives
+* Scalable Text and Layout.
+* Consistent and Predictable Design.
+* Testing Against Accessibility Standards, Guidelines and Legal Compliances (Examples : Americans with Disabilities Act (ADA), Section 508 of the Rehabilitation Act, European Accessibility Act (EEA), WCAG 2.0/2.1 A, 2.0/2.1 AA, 2.0/2.1 AAA (Web Content Accessibility Guidelines) etc.)
+
+### WCAG (Web Content Accessibility Guidelines) 
+* WCAG is an international standard for Web Accessibility
+* Developed by [W3C (World Wide Web) process](https://www.w3.org/WAI/standards-guidelines/w3c-process/), it provides a set of recommendation and guidelines to make web content more accessible
+•WCAG has three levels of compliance
+* 1. **WCAG 2.0/2.1 A:** Basic web accessibility features
+* 2. **WCAG 2.0/2.1 AA:** More inclusive features that cover a wide range of disabilities (most common level for legal requirement)
+* 3. **WCAG 2.0/2.1 AAA:** The highest level with the most comprehensive accessibility features
+
+### Accessibility Compliance Standards Across Regions 
+<img width="894" alt="image" src="https://github.com/user-attachments/assets/148de556-a7df-4f49-a5fd-974e35cc36f1">
+
+### NALA Accessibility Scope
+
+* Uses @axe-core/playwright library for accessibility testing
+
+* Accessibility Testing Scope
+  * 1. Milo Sections / Blocks Level: Scans section or blocks against WCAG guidelines for accessibility validations
+  * 2. Entire Web Page Level: Scanning the entire web page against WCAG guidelines for accessibility validations
+
