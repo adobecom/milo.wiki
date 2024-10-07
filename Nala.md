@@ -147,3 +147,12 @@ NALA tests can be run in the following modes on multiple browsers (Chrome, Firef
   * 1. Milo Sections / Blocks Level: Scans section or blocks against WCAG guidelines for accessibility validations
   * 2. Entire Web Page Level: Scanning the entire web page against WCAG guidelines for accessibility validations
 
+* Accessibility test method/function: 
+  <img width="1333" alt="image" src="https://github.com/user-attachments/assets/6b6e7377-c471-428a-8fda-59f0384bb386">
+
+* Accessibility Test Step: All Nala automation scripts for Milo application include accessibility test step that scan for accessibility violations at sections/block    
+   <img width="937" alt="image" src="https://github.com/user-attachments/assets/04ace9dc-acca-4d75-9812-2795f149483a">
+
+* GitHub Action Run 
+  <img width="1287" alt="image" src="https://github.com/user-attachments/assets/379b624c-78f8-4afa-96e3-c31747092e51">
+
