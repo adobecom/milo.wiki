@@ -141,22 +141,27 @@ NALA tests can be run in the following modes on multiple browsers (Chrome, Firef
 
 ### NALA Accessibility Scope
 
-* Uses @axe-core/playwright library for accessibility testing
+#### Uses [@axe-core/playwright](https://www.npmjs.com/package/@axe-core/playwright) library for accessibility testing
 
-* Accessibility Testing Scope
+#### Accessibility Testing Scope
   * 1. Milo Sections / Blocks Level: Scans section or blocks against WCAG guidelines for accessibility validations
   * 2. Entire Web Page Level: Scanning the entire web page against WCAG guidelines for accessibility validations
 
-* Accessibility test method/function: 
+#### Accessibility test method/function: 
   <img width="1333" alt="image" src="https://github.com/user-attachments/assets/6b6e7377-c471-428a-8fda-59f0384bb386">
 
-* Accessibility Test Step: All Nala automation scripts for the Milo application include an accessibility test step that scans for accessibility violations at sections/block    
+#### Accessibility Test Step: All Nala automation scripts for the Milo application include an accessibility test step that scans for accessibility violations at sections/block    
    <img width="937" alt="image" src="https://github.com/user-attachments/assets/04ace9dc-acca-4d75-9812-2795f149483a">
 
-* GitHub Action Run 
+#### **GitHub Action Run**
   <img width="1287" alt="image" src="https://github.com/user-attachments/assets/379b624c-78f8-4afa-96e3-c31747092e51">
 
-* Nala Accessibility HTML Report
+#### **Nala Accessibility HTML Report**
 
-  <img width="1571" alt="image" src="https://github.com/user-attachments/assets/fee4f45d-dadf-4756-aa3d-d418f52f28b9">
+  * <img width="1571" alt="image" src="https://github.com/user-attachments/assets/fee4f45d-dadf-4756-aa3d-d418f52f28b9">
 
+  * <img width="1650" alt="image" src="https://github.com/user-attachments/assets/c478083d-5d77-415f-9e68-f8b1134336f6">
+
+#### **Nala Accessibility Terminal Debug / Report**
+
+<img width="1546" alt="image" src="https://github.com/user-attachments/assets/bc3e6e9a-67c0-4997-bf51-5f200d7b560c">
