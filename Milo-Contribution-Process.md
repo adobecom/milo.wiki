@@ -22,6 +22,7 @@ _Note: The "queue" is not obvious, but you can investigate the most recent [work
 5. Cherry-pick the commit(s) from PR-1
 6. Open a revert to stage PR-2
 7. Merge PR-2 into stage
+
 _Note: Given the commit hash differences, merging stage into main might include the changes in the diff and merge the extra commit from stage into main, but this can safely be ignored_
 
 ### Allowing for exceptions
