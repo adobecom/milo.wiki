@@ -15,10 +15,14 @@ _Note: The "queue" is not obvious, but you can investigate the most recent [work
 - Bug on prod: Open PR to revert PR or batch and restart at "Getting your code to production"
 
 ### CSO 
-- Revert stage batch or the PR that causes the CSO. Go on the merged PR(s) and click the "revert" button. (Notify folks to re-open their PRs afterwards)
-- Create a PR to merge into stage with the fix or production-PR-revert
-- Get 2 approvals on it or an admin can instantly merge after tests are green & then you can manually trigger the [merge to stage workflow](https://github.com/adobecom/milo/actions/workflows/merge-to-stage.yaml)
-- Try to get the fix tested, but in a CSO case it's fine to simply apply the 4 SOT labels and let the [merge to main workflow](https://github.com/adobecom/milo/actions/workflows/merge-to-main.yaml) or an admin merge into main.
+1. Create a revert and raise PR-1 from main
+2. Test on PR-1's branch and get QE sign-off
+3. PR-1 should go as 'merge' commit into main
+4. Checkout a new branch based on stage
+5. Cherry-pick the commit(s) from PR-1
+6. Open a revert to stage PR-2
+7. Merge PR-2 into stage
+_Note: Given the commit hash differences, merging stage into main might include the changes in the diff and merge the extra commit from stage into main, but this can safely be ignored_
 
 ### Allowing for exceptions
 There is an ongoing [discussion](https://github.com/orgs/adobecom/discussions/2394) which we'd love you to chime in on
