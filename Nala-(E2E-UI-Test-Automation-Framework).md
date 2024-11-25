@@ -156,6 +156,10 @@ NALA tests can be run in the following modes on multiple browsers (Chrome, Firef
 #### **GitHub Action Run**
   <img width="1287" alt="image" src="https://github.com/user-attachments/assets/379b624c-78f8-4afa-96e3-c31747092e51">
 
+#### **Nala Accessibility Test Commands**
+    * npm run a11y <url>
+    * ex:  `npm run a11y https://developer.adobe.com`
+
 #### **Nala Accessibility HTML Report**
 
   * <img width="1571" alt="image" src="https://github.com/user-attachments/assets/fee4f45d-dadf-4756-aa3d-d418f52f28b9">
