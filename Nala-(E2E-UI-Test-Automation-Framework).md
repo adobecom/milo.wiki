@@ -157,8 +157,32 @@ NALA tests can be run in the following modes on multiple browsers (Chrome, Firef
   <img width="1287" alt="image" src="https://github.com/user-attachments/assets/379b624c-78f8-4afa-96e3-c31747092e51">
 
 #### **Nala Accessibility Test Commands**
-    * npm run a11y <url>
-    * ex:  `npm run a11y https://developer.adobe.com`
+1. Run an accessibility test on any URL / page,
+>    * **npm run a11y url**
+>    * ex: `npm run a11y https://developer.adobe.com`
+
+2. Run an accessibility test on any section of a page ( ex, particular section, milo blocks, or any web element)
+>    * **npm run a11y url -- -s='body'**
+>    * examples: 
+>         * `npm run a11y https://developer.adobe.com -- -s='body' `
+>         * `npm run a11y https://developer.adobe.com -- -s='.section'`
+>         * `npm run a11y https://developer.adobe.com -- -s='.accordion' `
+        
+3. Run accessibility tests against any WCAG tags, such as wcag21a, wcag21aa, and others
+>    * **npm run a11y url -- -t=wcag2a**
+>    * ex: 
+>         * `npm run a11y https://developer.adobe.com -- -t=wcag2a`
+>         * `npm run a11y https://developer.adobe.com -- -t='wcag2a','wcag2aa'`
+
+4. Run accessibility tests on multiple URLs by adding them to a .txt file
+>    * **npm run a11y url -- -f=filepath.txt**
+>    * ex: 
+>         * `npm run a11y https://developer.adobe.com -- -f=path.txt`
+
+5. Run accessibility tests on any of the milo envs
+>    * **npm run a11y [env] [page path]**
+>    * ex: 
+>         * `npm run a11y stage /drafts/nala/accordion/accordion`
 
 #### **Nala Accessibility HTML Report**
 
