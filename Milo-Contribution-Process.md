@@ -11,22 +11,23 @@ Let's highlight the most important aspects here:
 
 _Note: The "queue" is not obvious, but you can investigate the most recent [workflow runs](https://github.com/adobecom/milo/actions/workflows/merge-to-stage.yaml) to see why your PR was merged or not. If still unsure, reach out to #milo-dev_
 
-### Fixing prod bugs
-- Bug on prod: Open PR to revert PR or batch and restart at "Getting your code to production"
+### Fast-Tracking Pull Requests to Production for CSOs and VP approved exceptions
+1. Open a Pull Request:
+- Create a pull request or revert-PR for your changes to both the stage and main branches.
+- This means you are proposing changes to both branches at the same time.
+2. Get QE Approvals:
+- Obtain all necessary approvals to merge your PR into the stage branch.
+3. Merge into Stage:
+- Once approved, merge your PR into the stage branch.
+- After merging, get a sign-off from the team to confirm everything works as expected on stage.
+4. Merge Directly to Main:
+- Use the 'merge' option (not the default 'squash') to merge the PR directly into the main branch.
+- As you opened a PR directly to main, you bypass any changes that might currently be on stage.
 
-### CSO 
-1. Create a revert and raise PR-1 from main
-2. Test on PR-1's branch and get QE sign-off
-3. PR-1 should go as 'merge' commit into main
-4. Checkout a new branch based on stage
-5. Cherry-pick the commit(s) from PR-1
-6. Open a revert to stage PR-2
-7. Merge PR-2 into stage
-
-_Note: Given the commit hash differences, merging stage into main might include the changes in the diff and merge the extra commit from stage into main, but this can safely be ignored_
+_Note: When you merge stage into main, there might be some differences in commit hashes. This could include extra commits from stage in the main branch, but you can safely ignore these differences._
 
 ### Allowing for exceptions
-There is an ongoing [discussion](https://github.com/orgs/adobecom/discussions/2394) which we'd love you to chime in on
+There is an ongoing [discussion](https://github.com/orgs/adobecom/discussions/2394) which we'd love you to chime in on...
 
 ### PR Labels
   - Every PR must be tested. QE should apply the **'Ready for Stage'** label only after a PR has received approvals, all checks have passed, and testing is complete.
