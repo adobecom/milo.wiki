@@ -16,10 +16,10 @@ _Note: The "queue" is not obvious, but you can investigate the most recent [work
 - Create a pull request or revert-PR for your changes to both the stage and main branches.
 - This means you are proposing the same changes to both branches at the same time.
 2. Get QE Approvals:
-- Obtain all necessary approvals to merge your PR into the stage branch.
+- Obtain QE approval to merge your PR into the stage branch.
 3. Merge into Stage:
 - Once approved, merge your PR into the stage branch.
-- After merging, get a sign-off from the team to confirm everything works as expected on stage.
+- After merging, get a sign-off from at least one QE to confirm everything works as expected on stage.
 4. Merge Directly to Main:
 - Use the 'merge' option (not the default 'squash') to merge the PR directly into the main branch.
 - As you opened a PR directly to main, you bypass any changes that might currently be on stage.
