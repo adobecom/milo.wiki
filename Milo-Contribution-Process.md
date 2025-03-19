@@ -6,8 +6,6 @@
 
 _Note: The "queue" is not obvious, but you can investigate the most recent [workflow runs](https://github.com/adobecom/milo/actions/workflows/merge-to-stage.yaml) to see why your PR was merged or not. If still unsure, reach out to #milo-dev_
 
-_Note: When you merge stage into main, there might be some differences in commit hashes. This could include extra commits from stage in the main branch, but you can safely ignore these differences._
-
 ### PR Labels
   - Every PR must be tested. QE should apply the **'Ready for Stage'** label only after a PR has received approvals, all checks have passed, and testing is complete.
   - The **'high impact'** label will trigger a message in #milo-community & #milo-changelog for PRs that require additional review from consumers, GWP, design, etc.
