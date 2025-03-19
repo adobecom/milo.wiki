@@ -5,7 +5,7 @@ A guideline on how to get your changes to production on a time-crunch.
   - This ensures that the same changes are proposed to both branches simultaneously.
 - **Get QE Approvals:**
   - Secure QE approval for both pull requests to ensure they can be merged into the stage and main branches.
-- **Merge into Stage for Testing::**
+- **Merge into Stage for Testing:**
   - Once you have QE approval, merge the PR into the stage branch ('squash'). This step is solely for testing purposes and branch parity.
   - Note: You will not merge the entire stage branch into main.
 - **Merge Directly to Main:**
