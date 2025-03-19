@@ -10,3 +10,5 @@ _Note: The "queue" is not obvious, but you can investigate the most recent [work
   - Every PR must be tested. QE should apply the **'Ready for Stage'** label only after a PR has received approvals, all checks have passed, and testing is complete.
   - The **'high impact'** label will trigger a message in #milo-community & #milo-changelog for PRs that require additional review from consumers, GWP, design, etc.
   - The **'high priority'** label will prioritize PRs in the merge queue. Please reserve this label for JIRA BLOCKERS only.
+
+For emergencies, see the separate [CSO docs](https://github.com/adobecom/milo/wiki/Fast%E2%80%90Tracking-Pull-Requests-to-Production-for-CSOs-and-VP-approved-exceptions)
