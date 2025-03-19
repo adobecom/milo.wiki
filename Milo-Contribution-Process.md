@@ -12,17 +12,17 @@ Let's highlight the most important aspects here:
 _Note: The "queue" is not obvious, but you can investigate the most recent [workflow runs](https://github.com/adobecom/milo/actions/workflows/merge-to-stage.yaml) to see why your PR was merged or not. If still unsure, reach out to #milo-dev_
 
 ### Fast-Tracking Pull Requests to Production for CSOs and VP approved exceptions
-1. Open a Pull Request:
-- Create a pull request or revert-PR for your changes to both the stage and main branches.
-- This means you are proposing the same changes to both branches at the same time.
-2. Get QE Approvals:
-- Obtain QE approval to merge your PR into the stage branch.
-3. Merge into Stage:
-- Once approved, merge your PR into the stage branch.
-- After merging, get a sign-off from at least one QE to confirm everything works as expected on stage.
-4. Merge Directly to Main:
-- Use the 'merge' option (not the default 'squash') to merge the PR directly into the main branch.
-- As you opened a PR directly to main, you bypass any changes that might currently be on stage.
+- **Open a Pull Request:**
+  - Create a pull request or revert-PR for your changes to both the stage and main branches.
+  - This means you are proposing the same changes to both branches at the same time.
+- **Get QE Approvals:**
+  - Obtain QE approval to merge your PR into the stage branch.
+- **Merge into Stage:**
+  - Once approved, merge your PR into the stage branch.
+  - After merging, get a sign-off from at least one QE to confirm everything works as expected on stage.
+- **Merge Directly to Main:**
+  - Use the 'merge' option (not the default 'squash') to merge the PR directly into the main branch.
+  - As you opened a PR directly to main, you bypass any changes that might currently be on stage.
 
 _Note: When you merge stage into main, there might be some differences in commit hashes. This could include extra commits from stage in the main branch, but you can safely ignore these differences._
 
