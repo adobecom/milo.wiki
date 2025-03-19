@@ -14,7 +14,7 @@ _Note: The "queue" is not obvious, but you can investigate the most recent [work
 ### Fast-Tracking Pull Requests to Production for CSOs and VP approved exceptions
 1. Open a Pull Request:
 - Create a pull request or revert-PR for your changes to both the stage and main branches.
-- This means you are proposing changes to both branches at the same time.
+- This means you are proposing the same changes to both branches at the same time.
 2. Get QE Approvals:
 - Obtain all necessary approvals to merge your PR into the stage branch.
 3. Merge into Stage:
