@@ -1,0 +1,1 @@
+`mas-ff-3in1` - if set to 'off' 3in1 feature is disabled for this page. Any other value or no flag - 3in1 is enabled. 3in1 is a set of Modals provided by Commerce team that open when user clicks Merch CTA (e.g.'Buy Now' button).
