@@ -1,4 +1,4 @@
-# Feature Flags (metadata)
+# Request Parameters
 
 | Feature Flag                         | Meaning | Values             | Default |
 | --------                     | ------- | -------            | ------- |
@@ -10,8 +10,13 @@
 | ?env=stage                   |         |                    |         |
 | ?commerce.env=stage          |         | stage, prod        | prod    |
 | ?commerce.landscape=DRAFT    |         | DRAFT, PUBLISHED   |PUBLISHED|
+| ?mas.preview=on              |show published/unpublished M@S cards content | off/false for published content, on/true for unpublished    | aem.page/www.stage.adobe.com - on, rest - off        |
 
-# Request Parameters
+# Feature Flags (metadata)
+
+
 | Request Parameter           | Meaning | Values             | Default |
 | --------                    | ------- | -------            | ------- |
-| ?mas.preview=on             |show published/unpublished M@S cards content | off/false for published content, on/true for unpublished    | aem.page/www.stage.adobe.com - on, rest - off        |
+| checkout-client-id          |  Merch CTA 'cli' parameter, except 3in1 modals       | creative, mini_plans, doc_cloud etc   |         |
+| m7-checkout-client-id       |         |   acom_biz etc                 |         |
+| mas-ff-3in1                 |         |   on/off                 |   on      |
