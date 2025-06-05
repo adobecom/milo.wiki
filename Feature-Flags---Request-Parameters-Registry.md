@@ -21,4 +21,5 @@
 | m7-checkout-client-id       |         |   acom_biz etc                 |         |
 | mas-ff-3in1                 |         |   on/off                 |   on      |
 | mas-ff-annual-price         |         | any value - enabled,empty-disabled      |       |
+| mas-ff-default-flag         | Enables new default values for commerce flags : tax, old, seat, exclusive       | true      |       |
 
