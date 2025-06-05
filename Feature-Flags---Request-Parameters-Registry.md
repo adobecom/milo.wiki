@@ -22,5 +22,5 @@
 | mas-ff-3in1                 |         |   on/off                 |   on      |
 | mas-ff-annual-price         |         | any value - enabled,empty-disabled      |       |
 | mas-ff-default-flag         | Enables new default values for commerce flags : tax, old, seat, exclusive       | true      |       |
-| mas-ff-copy-cta         | Add Copy to Clipboard button next to every commerce CTA on the page       | on/off      |    off   |
+| mas-ff-copy-cta         | Add Copy to Clipboard button next to every commerce CTA on the page       | on/off      |     |
 
