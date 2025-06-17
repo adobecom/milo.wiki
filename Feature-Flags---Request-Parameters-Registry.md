@@ -10,7 +10,8 @@
 | ?env=stage                   |         |                    |         |
 | ?commerce.env=stage          |         | stage, prod        | prod    |
 | ?commerce.landscape=DRAFT    |         | DRAFT, PUBLISHED   |PUBLISHED|
-| ?mas.preview=on              |show published/unpublished M@S cards content | off/false for published content, on/true for unpublished    | aem.page/www.stage.adobe.com - on, rest - off        |
+| ?mas.preview=on              |show published/unpublished M@S cards content | off/false for published content, on/true for unpublished    | aem.page/www.stage.adobe.com - on (only if there is no mas-io-url present!), rest - off        |
+| ?mas-io-url=https://...      | use custom IO workspace | if you add mas-io-url, preview won't work! (mas.preview=on won't be active)    |         |
 
 # Feature Flags (metadata)
 
