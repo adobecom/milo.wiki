@@ -9,7 +9,7 @@ Our releases are automated but don't support specific release timing. There are 
 #### 1. Metadata/Project Flag (Recommended)
 - **Use case**: Project-specific feature rollouts
 - **Pros**: Safest, easiest to revert, authoring change only
-- **Cons**: May not work for global rollouts requiring exact timing
+- **Cons**: May not work for global across all consumers
 
 #### 2. Stage Batch Hold (Recommended)
 - **Use case**: Short delays (max 1 day)
