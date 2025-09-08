@@ -24,5 +24,5 @@
 | mas-ff-annual-price         |         | any value - enabled,empty-disabled      |       |
 | mas-ff-defaults         | Enables new default values for commerce flags : tax, old, seat, exclusive       | on/off      |       |
 | mas-ff-copy-cta         | Add Copy to Clipboard button next to every commerce CTA on the page       | on/off      |  off |
-| mas-geo-detection         | Check geo locale for lang first page       | on/off      | off |
+| mas-geo-detection         | Check geo locale for lang first page [#4725](https://github.com/adobecom/milo/pull/4725/files)   | on/off      | off |
 
