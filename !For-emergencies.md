@@ -18,6 +18,7 @@ A guideline on how to get your changes to production for emergencies.
 
 #### Get QE Approvals
   - Secure QE approval for both pull requests (A, B) to ensure they can be merged into the stage and main branches.
+  - The PR should contain a "Ready for Stage" or "Ready for Main" label.
 #### Merge into Stage for Testing
   - Once you have QE approval, merge the PR (A) into the stage branch ('squash'). This step is solely for testing purposes and branch parity.
   - Note: You will not merge the entire stage branch into main.
