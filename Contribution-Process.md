@@ -45,7 +45,7 @@ Note: Only Milo Admins and the automated pipeline can merge to stage and main. R
 
 
 ### Emergencies
-in case of any **emergencies** or **exceptions**, see the separate [CSO docs](https://github.com/adobecom/milo/wiki/Fast%E2%80%90Tracking-Pull-Requests-to-Production-for-CSOs-and-VP-approved-exceptions)
+in case of any **emergencies** or **exceptions**, see the separate [CSO docs](https://github.com/adobecom/milo/wiki/!For-emergencies)
 
 
 ## PR Labels - Full Reference 
